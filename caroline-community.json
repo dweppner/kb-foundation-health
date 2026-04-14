@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "name": "Foundation Health",
+  "files": [
+    {
+      "path": "adults/exercise/sources/2026-04-14-aerobic-exercise-benefits.md",
+      "sha256": "99e83216fa11709dde7ec2c4b62157bc90462adbd524b8cd154678aa8066707c"
+    },
+    {
+      "path": "adults/exercise/sources/2026-04-14-flexibility-and-mobility.md",
+      "sha256": "2c4ac6234f3d4f129c5dc0b2dc154ad8f753c6ac13bfc34d4466a538a5112d6b"
+    },
+    {
+      "path": "adults/exercise/sources/2026-04-14-physical-activity-guidelines.md",
+      "sha256": "e824812c3504a430b497cd14232f65e4dbb2de9edd1d98d69bb04e3d36105fa9"
+    },
+    {
+      "path": "adults/exercise/sources/2026-04-14-strength-training-fundamentals.md",
+      "sha256": "e059155a99f670280edd450e2f76e021171baa0bb60d9b8c8cd047174e95c710"
+    },
+    {
+      "path": "adults/nutrition/sources/2026-04-14-dietary-guidelines-overview.md",
+      "sha256": "143421919fe7c72941e34cec8d96c086e90b61dc3683a5c24ac663fd353af6c4"
+    },
+    {
+      "path": "adults/nutrition/sources/2026-04-14-fiber-and-gut-health.md",
+      "sha256": "a9af6ec67cb9f81ab86721a58a01e22c4d9471f2e8a27026ddd8fc226fc5fad0"
+    },
+    {
+      "path": "adults/nutrition/sources/2026-04-14-hydration-fundamentals.md",
+      "sha256": "1d6825f99e5e31aa45dbd4bfa1612d429247982f30a03cee07c731f43591faed"
+    },
+    {
+      "path": "adults/nutrition/sources/2026-04-14-macronutrients-explained.md",
+      "sha256": "95d047c4f07f6374e025ebb39d84f689644068da93ccebddc431f83b1e54550a"
+    },
+    {
+      "path": "adults/nutrition/sources/2026-04-14-micronutrients-vitamins-minerals.md",
+      "sha256": "40247b11f3d0bfbf5fc7e1d3f6321f79458e570d0cbf736041ef40f4e105a915"
+    },
+    {
+      "path": "adults/preventive-care/sources/2026-04-14-annual-health-screenings.md",
+      "sha256": "36966fa02e7e8a7c279095b7119ba631bc62cdbfd04b68e9921ace6b5d194d0e"
+    },
+    {
+      "path": "adults/preventive-care/sources/2026-04-14-bmi-body-composition.md",
+      "sha256": "f2f342b08f7e18e2b6d9646f3ba0130e2b547df8109d14822d41fe7a775ef3d4"
+    },
+    {
+      "path": "adults/preventive-care/sources/2026-04-14-immune-system-basics.md",
+      "sha256": "1e3dea2b97dd5703865986f178053922776a510085021c8de55c3bfbbe796efb"
+    },
+    {
+      "path": "adults/preventive-care/sources/2026-04-14-vaccination-schedule-adults.md",
+      "sha256": "82431da2f77e227c812b0730443a7a53477c987a3051fbb2f29aeaf97261097e"
+    },
+    {
+      "path": "adults/preventive-care/sources/2026-04-14-vital-signs-explained.md",
+      "sha256": "ad5c8ffb936613b8b600cb0ea2297e102340c76aa57e058327b98f9a812e1656"
+    },
+    {
+      "path": "adults/sleep/sources/2026-04-14-circadian-rhythm-health.md",
+      "sha256": "670962e01854a58aa8f3287cddc3921eaa1d7eab986821e14b8c617e3bba55ad"
+    },
+    {
+      "path": "adults/sleep/sources/2026-04-14-sleep-architecture-stages.md",
+      "sha256": "3e69174ec8a3947d2da5cb3df16b12772188728c3b57b87e7638ecc4a98a45d2"
+    },
+    {
+      "path": "adults/sleep/sources/2026-04-14-sleep-hygiene-fundamentals.md",
+      "sha256": "22d0dc01fbfb1f37ff0592d4bb6de3994a06c04506aa72fb2ccc6813ddba87bb"
+    }
+  ]
+}
